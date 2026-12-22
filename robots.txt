@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alfa-solucoes-refrigeracao.vercel.app/sitemap.xml
